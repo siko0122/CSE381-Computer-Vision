@@ -1,0 +1,18 @@
+{
+  "count": 3,
+  "objects": [
+    {
+      "major_mm": 41.0,
+      "minor_mm": 26.8
+    },
+    {
+      "major_mm": 56.3,
+      "minor_mm": 33.1
+    },
+    {
+      "major_mm": 48.0,
+      "minor_mm": 43.2
+    }
+  ],
+  "reference_mm": 40
+}
