@@ -1,0 +1,17 @@
+{
+  "exposures": [
+    {
+      "file": "ev1.png",
+      "seconds": 0.12
+    },
+    {
+      "file": "ev2.png",
+      "seconds": 0.65
+    },
+    {
+      "file": "ev3.png",
+      "seconds": 3.2
+    }
+  ],
+  "gamma": 2.2
+}
