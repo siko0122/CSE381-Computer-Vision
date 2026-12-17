@@ -1,0 +1,32 @@
+{
+  "reference_corners": [
+    [
+      28,
+      24
+    ],
+    [
+      128,
+      24
+    ],
+    [
+      128,
+      124
+    ],
+    [
+      28,
+      124
+    ]
+  ],
+  "reference_side_mm": 20,
+  "diameters_mm": [
+    21,
+    23,
+    25
+  ],
+  "values_piastres": [
+    25,
+    50,
+    100
+  ],
+  "tolerance_mm": 0.95
+}

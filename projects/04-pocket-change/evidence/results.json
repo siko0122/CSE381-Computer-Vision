@@ -1,0 +1,55 @@
+{
+  "count": 6,
+  "total_egp": 3.5,
+  "detections": [
+    {
+      "centre_px": [
+        253.5,
+        102.5
+      ],
+      "diameter_mm": 24.96,
+      "piastres": 100
+    },
+    {
+      "centre_px": [
+        344.5,
+        285.5
+      ],
+      "diameter_mm": 24.96,
+      "piastres": 100
+    },
+    {
+      "centre_px": [
+        427.5,
+        101.5
+      ],
+      "diameter_mm": 23.32,
+      "piastres": 50
+    },
+    {
+      "centre_px": [
+        555.5,
+        293.5
+      ],
+      "diameter_mm": 23.32,
+      "piastres": 50
+    },
+    {
+      "centre_px": [
+        152.5,
+        292.5
+      ],
+      "diameter_mm": 20.96,
+      "piastres": 25
+    },
+    {
+      "centre_px": [
+        606.5,
+        119.5
+      ],
+      "diameter_mm": 20.96,
+      "piastres": 25
+    }
+  ],
+  "pixels_per_mm": 5.0
+}
