@@ -1,0 +1,17 @@
+{
+  "views": 3,
+  "pairs": [
+    {
+      "matches": 439,
+      "inliers": 322
+    },
+    {
+      "matches": 424,
+      "inliers": 319
+    }
+  ],
+  "canvas_px": [
+    1160,
+    352
+  ]
+}
