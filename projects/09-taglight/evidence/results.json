@@ -1,0 +1,9 @@
+{
+  "tile_median_sd_before": 40.5,
+  "tile_median_sd_after": 5.15,
+  "bgr_white_balance_gains": [
+    1.08,
+    0.969,
+    0.96
+  ]
+}
