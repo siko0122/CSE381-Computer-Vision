@@ -1,0 +1,9 @@
+{
+  "frames": 32,
+  "anchored_frames": 32,
+  "observations_by_marker": {
+    "3": 32,
+    "14": 32
+  },
+  "median_corner_reprojection_px": 0.225
+}
